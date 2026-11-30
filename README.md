@@ -30,7 +30,7 @@
 
 ## Prérequis
 
-- Dolibarr >= 11.0 (branche `20.0` : Dolibarr 20.0).
+- Dolibarr >= 16.0 (branche `20.0` : Dolibarr 20.0).
 - Modules MMI : `mmicommon`. **`mmicommon` doit être activé en premier.**
 - Modules cœur : `ticket`.
 
